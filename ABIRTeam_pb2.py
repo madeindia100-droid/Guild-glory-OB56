@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # ==============================================================================
-#  OB56 ABIR GLORY BOT — Team Protobuf Module (ABIRTeam_pb2)
+#  OB56 OMOR GLORY BOT — Team Protobuf Module (ABIRTeam_pb2)
 #  Developer & Owner: Abir (Dev Abir)
 #
 #  [WARNING / সতর্কবার্তা]
@@ -8,4 +8,4 @@
 #  Unauthorized copying, stealing, or rebranding under another name/credit
 #  is strictly prohibited.
 # ==============================================================================
-from ABIRFF_pb2 import *
+from OMORFF_pb2 import *
